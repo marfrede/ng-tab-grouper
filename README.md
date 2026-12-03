@@ -30,3 +30,5 @@ Works with both the classic naming (`user-card.component.ts`) and the Angular 20
 ## License
 
 [EUPL-1.2](LICENSE)
+
+Angular logo by Google, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
