@@ -1,7 +1,7 @@
 {
   "name": "ng-tab-grouper",
   "displayName": "Tab Grouper for Angular",
-  "description": "Keeps the files of an Angular component next to each other in the tab bar, sorted alphabetically.",
+  "description": "Keeps the files of an Angular component next to each other in the tab bar, each new tab placed in alphabetical position among its siblings.",
   "version": "1.0.1",
   "publisher": "marvinfrede",
   "license": "EUPL-1.2",
@@ -34,7 +34,7 @@
         "angularTabGrouper.sameFolderOnly": {
           "type": "boolean",
           "default": true,
-          "description": "Only group files that live in the same folder (prevents e.g. every index.ts from being grouped)."
+          "description": "Only treat files in the same folder as siblings (prevents e.g. every index.ts from being placed together)."
         }
       }
     }
